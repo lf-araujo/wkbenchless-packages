@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "name": "wkb-collab",
+      "description": "P2P collaborative editing over Tox (CRDT), and a message channel other packages use",
+      "repo": "https://github.com/lf-araujo/wkb-collab",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.6.0"
+    },
+    {
+      "name": "wkb-export",
+      "description": "Export org to notebook HTML, LaTeX PDF and Beamer PDF via pandoc; holds wkblayout, the shared layout directives",
+      "repo": "https://github.com/lf-araujo/wkb-export",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.6.0"
+    },
+    {
+      "name": "wkb-org-tracked",
+      "description": "Word .docx <-> org round-trip with tracked changes as CriticMarkup (a port of org-tracked-docx)",
+      "repo": "https://github.com/lf-araujo/wkb-org-tracked",
+      "kind": "native",
+      "requires": [
+        "wkb-export"
+      ],
+      "minEditor": "0.6.0"
+    },
+    {
+      "name": "wkb-references",
+      "description": "Reference tools for manuscripts (citations, BibTeX lookups)",
+      "repo": "https://github.com/lf-araujo/wkb-references",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.6.0"
+    },
+    {
+      "name": "wkb-copilot",
+      "description": "GitHub Copilot ghost-text completion via copilot-language-server",
+      "repo": "https://github.com/lf-araujo/wkb-copilot",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.6.0"
+    },
+    {
+      "name": "wkb-package-template",
+      "description": "A starting point for a wkbenchless package",
+      "repo": "https://github.com/lf-araujo/wkb-package-template",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.6.0"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+#+TITLE: wkbenchless-packages
+
+The public package channel for [[https://github.com/lf-araujo/wkbenchless][wkbenchless]]: =channel.json= lists
+the packages =M-x package-install= offers. The editor reads this channel by
+default; add others in =config.nims= with =addChannel(url)=.
+
+* Listing a package
+Add an entry to =channel.json= and open a pull request:
+#+begin_src json
+{"name": "wkb-mything", "description": "One line on what it does",
+ "repo": "https://github.com/you/wkb-mything", "ref": "v0.1.0",
+ "kind": "native", "requires": [], "minEditor": "0.6.0"}
+#+end_src
+=ref= (a tag or branch) is optional; without it the default branch is cloned.
+=requires= names other packages, installed first. See
+[[https://github.com/lf-araujo/wkb-package-template][wkb-package-template]] for how to write one.
