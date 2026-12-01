@@ -2,6 +2,14 @@
   "schema": 1,
   "packages": [
     {
+      "name": "wkb-babel",
+      "description": "Org-babel: run src blocks in R, Python, Julia and bash sessions, #+RESULTS with content hashes, run-stale, :cache",
+      "repo": "https://github.com/lf-araujo/wkb-babel",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.7.0"
+    },
+    {
       "name": "wkb-collab",
       "description": "P2P collaborative editing over Tox (CRDT), and a message channel other packages use",
       "repo": "https://github.com/lf-araujo/wkb-collab",
