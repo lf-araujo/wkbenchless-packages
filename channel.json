@@ -44,12 +44,20 @@
       "minEditor": "0.6.0"
     },
     {
+      "name": "wkb-lsp",
+      "repo": "https://github.com/lf-araujo/wkb-lsp",
+      "description": "Language servers: completion as you type for R, Python, Nim and any server you register",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.7.1"
+    },
+    {
       "name": "wkb-copilot",
       "description": "GitHub Copilot ghost-text completion via copilot-language-server",
       "repo": "https://github.com/lf-araujo/wkb-copilot",
       "kind": "native",
       "requires": [],
-      "minEditor": "0.6.0"
+      "minEditor": "0.7.1"
     },
     {
       "name": "wkb-package-template",
