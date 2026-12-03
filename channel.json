@@ -52,6 +52,16 @@
       "minEditor": "0.7.1"
     },
     {
+      "name": "wkb-mermaid",
+      "description": "Mermaid diagrams (and SEM path diagrams) in org src blocks, drawn by nimaid",
+      "repo": "https://github.com/lf-araujo/wkb-mermaid",
+      "kind": "native",
+      "requires": [
+        "wkb-babel"
+      ],
+      "minEditor": "0.7.1"
+    },
+    {
       "name": "wkb-copilot",
       "description": "GitHub Copilot ghost-text completion via copilot-language-server",
       "repo": "https://github.com/lf-araujo/wkb-copilot",
