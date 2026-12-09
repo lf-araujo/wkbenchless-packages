@@ -70,6 +70,14 @@
       "minEditor": "0.7.1"
     },
     {
+      "name": "wkb-file-search",
+      "description": "nim-whisker's file search for agents (find-file, related, recent-files over ctl), allowlisted; opened files fed to the desktop's recent list and Zeitgeist (Linux; needs whisker-search)",
+      "repo": "https://github.com/lf-araujo/wkb-file-search",
+      "kind": "native",
+      "requires": [],
+      "minEditor": "0.9.0"
+    },
+    {
       "name": "wkb-package-template",
       "description": "A starting point for a wkbenchless package",
       "repo": "https://github.com/lf-araujo/wkb-package-template",
