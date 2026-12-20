@@ -10,14 +10,6 @@
       "minEditor": "0.7.0"
     },
     {
-      "name": "wkb-collab",
-      "description": "P2P collaborative editing over Tox (CRDT), and a message channel other packages use",
-      "repo": "https://github.com/lf-araujo/wkb-collab",
-      "kind": "native",
-      "requires": [],
-      "minEditor": "0.6.0"
-    },
-    {
       "name": "wkb-export",
       "description": "Export org to notebook HTML, LaTeX PDF and Beamer PDF via pandoc; holds wkblayout, the shared layout directives",
       "repo": "https://github.com/lf-araujo/wkb-export",
